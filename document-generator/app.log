@@ -1,0 +1,32 @@
+Document Generator starting...
+Recipe source: development
+LLM: openai/gpt-4o
+Running in DEVELOPMENT mode
+Server: 0.0.0.0:8000
+DEBUG: regenerate_outline_from_state called with title=''
+DEBUG: Updated global current_document_state: {'title': '', 'outline_json': '{\n  "title": "",\n  "general_instruction": "",\n  "resources": [],\n  "sections": []\n}', 'blocks': [{'id': '27d06982-38e3-4ba1-b7c0-54e1b650f80b', 'type': 'ai', 'heading': '', 'content': '', 'resources': [], 'collapsed': False, 'indent_level': 0}, {'id': '45ff440f-c45b-48b0-b740-2923161f6b5e', 'type': 'text', 'heading': '', 'content': '', 'resources': [], 'collapsed': True, 'indent_level': 0}]}
+=== CREATING DOCPACK at 2025-08-11T15:35:59.151178 ===
+Title: 
+Has outline_json: True
+Number of blocks: 2
+Full current_document_state: {'title': '', 'outline_json': '{\n  "title": "",\n  "general_instruction": "",\n  "resources": [],\n  "sections": []\n}', 'blocks': [{'id': '27d06982-38e3-4ba1-b7c0-54e1b650f80b', 'type': 'ai', 'heading': '', 'content': '', 'resources': [], 'collapsed': False, 'indent_level': 0}, {'id': '45ff440f-c45b-48b0-b740-2923161f6b5e', 'type': 'text', 'heading': '', 'content': '', 'resources': [], 'collapsed': True, 'indent_level': 0}]}
+DEBUG: Using title '' for docpack filename
+DEBUG: Generated filename: _20250811_153559_151.docpack (from title: '', timestamp: 20250811_153559)
+render_blocks called with 2 blocks at 1754951759154
+  Block 0 (27d06982-38e3-4ba1-b7c0-54e1b650f80b): 0 resources
+  Block 1 (45ff440f-c45b-48b0-b740-2923161f6b5e): 0 resources
+render_block_resources for block 27d06982-38e3-4ba1-b7c0-54e1b650f80b: 0 resources
+render_block_resources for block 45ff440f-c45b-48b0-b740-2923161f6b5e: 0 resources
+Traceback (most recent call last):
+  File "/home/momuno/AI_MADE_Explorations/momuno_recipe-tool/.venv/bin/document-generator-app", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/momuno/AI_MADE_Explorations/momuno_recipe-tool/apps/document-generator/document_generator_app/app.py", line 3694, in main
+    app.launch(server_name=server_name, server_port=server_port, mcp_server=True, pwa=True, share=False)
+  File "/home/momuno/AI_MADE_Explorations/momuno_recipe-tool/.venv/lib/python3.11/site-packages/gradio/blocks.py", line 2714, in launch
+    ) = http_server.start_server(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/momuno/AI_MADE_Explorations/momuno_recipe-tool/.venv/lib/python3.11/site-packages/gradio/http_server.py", line 156, in start_server
+    raise OSError(
+OSError: Cannot find empty port in range: 8000-8000. You can specify a different port by setting the GRADIO_SERVER_PORT environment variable or passing the `server_port` parameter to `launch()`.
+INFO:httpx:HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
